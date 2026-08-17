@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reedah’s Emporium | Shop Lip Care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="announcement"><span>✨ Nourish. Shine. Glow. ✨</span><span>💄 Premium Lip Care Products</span><span>🚚 Nationwide Delivery</span></div>
+<header class="site-header">
+<button class="mobile-toggle" id="mobileToggle">☰</button>
+<a class="logo" href="#home"><span>Reedah’s</span><b>EMPORIUM</b></a>
+<nav id="nav"><a class="active" href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
+<div class="header-actions"><button id="bagButton" type="button" aria-label="Open shopping bag">🛒 <i id="bagCount">0</i></button></div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-copy"><div class="pill">PREMIUM LIP CARE</div><h1>Nourish. Shine.<br><em>Glow.</em></h1><p>Discover high-quality lip care products that hydrate, protect, and bring out your natural beauty.</p><div class="hero-buttons"><a class="primary" href="#shop">Shop Now 🛍</a><a class="secondary" href="#about">Learn More</a></div></div>
+<div class="hero-image"><img src="hero-model.jpg" alt="Reedah's Emporium lip gloss"></div>
+</section>
+
+<section class="collection" id="shop">
+<div class="section-heading"><div><span></span> Our Collection <span></span></div><h2>Shop Our <em>Products</em></h2></div>
+<div class="product-grid">
+<article class="product-card"><div class="product-photo"><img src="product-holding.jpg"></div><div class="product-info"><span class="tag">BESTSELLER</span><h3>Reedah’s Lip Gloss</h3><p>High shine • Non-sticky • Long lasting</p><b>₦3,000</b><button onclick="openProduct('gloss')">View Product</button></div></article>
+<article class="product-card"><div class="product-photo simple-oil"><div class="fake-bottle"><span>Reedah’s</span><small>LIP OIL</small></div></div><div class="product-info"><h3>Lip Oil</h3><p>Nourishing everyday shine</p><b>₦2,000</b><button onclick="openProduct('oil')">View Product</button></div></article>
+<article class="product-card"><div class="product-photo simple-scrub"><div class="jar">Reedah’s<br><small>LIP SCRUB</small></div></div><div class="product-info"><h3>Lip Scrub</h3><p>Soft, smooth-looking lips</p><b>₦1,500</b><button onclick="openProduct('scrub')">View Product</button></div></article>
+<article class="product-card"><div class="product-photo simple-liner"><div class="liners">✎ ✎ ✎ ✎ ✎</div></div><div class="product-info"><h3>Lip Liner</h3><p>Define your everyday look</p><b>₦1,500–₦2,000</b><button onclick="openProduct('liner')">View Product</button></div></article>
+<article class="product-card"><div class="product-photo balm"><div class="balm">REEDAH’S<br><small>LIP BALM</small></div></div><div class="product-info"><h3>Lip Balm</h3><p>Simple daily lip care</p><b>₦1,000</b><button onclick="openProduct('balm')">View Product</button></div></article>
+</div>
+</section>
+
+<section class="why" id="about"><div class="why-copy"><span class="eyebrow">WHY REEDAH’S?</span><h2>Care that makes<br><em>you glow.</em></h2><p>Beautiful everyday lip care, made simple. Reedah’s Emporium brings together quality essentials for your routine.</p></div><div class="why-grid"><div><b>✦</b><h3>100% Original</h3><p>Quality you can trust.</p></div><div><b>🚚</b><h3>Fast Delivery</h3><p>Quick delivery across Lagos.</p></div><div><b>♡</b><h3>Customer Care</h3><p>We're here to help.</p></div><div><b>☏</b><h3>Secure Ordering</h3><p>Easy WhatsApp ordering.</p></div></div></section>
+
+<section class="order-banner" id="contact"><div><span>READY TO GLOW?</span><h2>Order your favourites<br><em>on WhatsApp.</em></h2><p>Free Lagos State University delivery on orders ₦25,000 and above ✨</p></div><a class="whatsapp" href="https://wa.me/2348121757186" target="_blank">WhatsApp<br><small>0812 175 7186</small></a></section>
+</main>
+
+<footer><div class="footer-brand"><span>Reedah’s</span><b>EMPORIUM</b></div><div class="footer-links"><a href="mailto:faridatbukunmi@gmail.com">faridatbukunmi@gmail.com</a><a href="https://www.tiktok.com/@reedahs_emporium" target="_blank">@reedahs_emporium</a><a href="tel:08121757186">0812 175 7186</a></div><p>Lagos, Nigeria · © 2026 Reedah’s Emporium</p></footer>
+
+<div class="drawer" id="productDrawer"><div class="drawer-panel"><button class="close" onclick="closeProduct()">×</button><div id="productContent"></div></div></div>
+<div class="drawer" id="cartDrawer"><div class="drawer-panel cart-panel"><button class="close" onclick="closeCart()">×</button><span class="eyebrow">YOUR BAG</span><h2>Your Shopping Bag</h2><div id="cartItems"></div><div class="total"><span>Total</span><b>₦<span id="cartTotal">0</span></b></div><button class="primary full" onclick="openCheckout()">Checkout</button><button class="secondary full" onclick="closeCart()">Continue Shopping</button></div></div>
+
+<div class="drawer" id="checkoutDrawer"><div class="drawer-panel checkout-panel"><button class="close" onclick="closeCheckout()">×</button><span class="eyebrow">SECURE CHECKOUT</span><h2>Complete your order</h2><p class="muted">We’ll send your order to Reedah’s Emporium on WhatsApp for confirmation.</p>
+<form id="checkoutForm">
+<div class="form-grid"><label>Customer name<input id="customerName" required placeholder="Your full name"></label><label>Phone number<input id="customerPhone" required type="tel" placeholder="080..."></label></div>
+<label>Order method<select id="method"><option>Delivery</option><option>Pickup</option></select></label>
+<label id="addressWrap">Delivery address<textarea id="address" placeholder="House number, street, area, Lagos"></textarea></label>
+<div class="form-grid"><label>Preferred delivery time<select id="deliveryTime"><option>Any time</option><option>Morning (9am–12pm)</option><option>Afternoon (12pm–4pm)</option><option>Evening (4pm–7pm)</option></select></label><label>Payment method<select id="payment"><option>Transfer</option><option>Cash on delivery</option><option>Pay on pickup</option></select></label></div>
+<div class="checkout-summary" id="checkoutSummary"></div>
+<button class="whatsapp full" type="submit">Place Order on WhatsApp</button>
+</form></div></div>
+
+<script src="script.js"></script>
+</body></html>
